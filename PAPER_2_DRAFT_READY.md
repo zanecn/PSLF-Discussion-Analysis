@@ -133,7 +133,7 @@ This is consistent with Bestvater & Monroe (2023) and arXiv 2410.14626 (2024), w
 
 ## 2.5 PSLF-specific empirical research
 
-**No peer-reviewed quantitative analysis of PSLF online discourse on Reddit or SDN exists.** Existing PSLF empirical research is either (a) qualitative interview-based ([Collier et al. 2024 *Critical Education*; ASU EPAA 2024 — VERIFY BEFORE SUBMISSION]) or (b) quantitative survey-based of borrower populations (AAMC GQ; CFPB Survey; Khoury et al. 2021 *J Surg Educ* PMC8648921 — note: prior drafts mis-attributed PMC8648921 to "Marcu et al. 2021"; the actual authors are Khoury et al. The Marcu et al. 2017 "Borrow or Serve?" PMC5483978 is a separate piece on financing options.). Discourse-as-signal has not been examined.
+**No peer-reviewed quantitative analysis of PSLF online discourse on Reddit or SDN exists.** Existing PSLF empirical research is either (a) qualitative interview-based (McKinnon-Crowley & Harris 2026 *Critical Education*; Collier et al. 2026 *Higher Education Politics & Economics*; Taylor et al. 2026 *Education Policy Analysis Archives*) or (b) quantitative survey-based of borrower populations (AAMC GQ; CFPB Survey; Khoury et al. 2021 *J Surg Educ* PMC8648921, an all-specialty trainee survey at three institutions — note: prior drafts mis-attributed PMC8648921 to "Marcu et al. 2021"; the actual authors are Khoury et al. The Marcu et al. 2017 "Borrow or Serve?" PMC5483978 is a separate piece on financing options.). Discourse-as-signal has not been examined.
 
 ## 2.6 Cohort heterogeneity in online communities
 

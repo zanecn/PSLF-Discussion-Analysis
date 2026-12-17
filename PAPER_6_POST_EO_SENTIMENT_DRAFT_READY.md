@@ -86,7 +86,7 @@ A small, focused, independent contribution that uses already-collected data with
 
 ### Introduction (~300 words)
 
-[INSERT BLOCK: Trump EO 14235 + ED Final Rule policy context; Brookings 2024 + CFPB 2024 PSLF debate context; online discourse as a real-time policy-sentiment indicator (cite Tsugawa & Ohsaki 2015, Choi/Aiello/Varga/Quercia 2020, Park & Conway 2017).]
+[INSERT BLOCK: Trump EO 14235 + ED Final Rule policy context; Reber & Turner 2026 (Brookings) + CFPB 2024 PSLF debate context; online discourse as a real-time policy-sentiment indicator (cite Tsugawa & Ohsaki 2015, Choi/Aiello/Varga/Quercia 2020, Park & Conway 2017).]
 
 ### Methods (~400 words)
 

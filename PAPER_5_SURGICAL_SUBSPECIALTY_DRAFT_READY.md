@@ -105,7 +105,7 @@ The **surgical-subspecialty comparison framing** (R17++ #5 reframe) is substanti
 
 ### Introduction (~300 words)
 
-[INSERT BLOCK: surgical-subspecialty debt context; Trump EO 14235 + ED Final Rule; for-profit chain expansion since 2014 (Lassner et al. 2022 ×2, ACGME 2025, HCA Healthcare 2014); gap in institution-level PSLF eligibility classification for surgical subspecialties.]
+[INSERT BLOCK: surgical-subspecialty debt context; Trump EO 14235 + ED Final Rule; for-profit chain expansion since 2014 (Lassner et al. 2022 ×2, HCA Healthcare 2021, Guldner & Neufeld 2026); gap in institution-level PSLF eligibility classification for surgical subspecialties.]
 
 ### Methods (~400 words)
 

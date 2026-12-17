@@ -52,7 +52,7 @@ The paper isn't substantively interesting in the way P3 is, but it's an **easy, 
 
 ### Background & Summary (~400 words)
 
-[INSERT BLOCK: PSLF program background → for-profit chain residency expansion since 2014 (Lassner et al. 2022 ×2, ACGME 2025, HCA Healthcare 2014) → measurement gap: no public, standardized classification of residency-program PSLF eligibility at the institution-year level → this work resolves that gap.]
+[INSERT BLOCK: PSLF program background → for-profit chain residency expansion since 2014 (Lassner et al. 2022 ×2, HCA Healthcare 2021, Guldner & Neufeld 2026) → measurement gap: no public, standardized classification of residency-program PSLF eligibility at the institution-year level → this work resolves that gap.]
 
 Trump EO 14235 (March 7, 2025) + ED Final Rule (FR Oct 31, 2025; effective July 1, 2026) make the classification time-sensitive. Pre-EO baseline (2021-2025) + first post-EO Match cycle (2026) covers the natural comparison window.
 
@@ -130,7 +130,7 @@ All scripts at https://github.com/zanecn/PSLF-Discussion-Analysis (commit `ffe49
 
 ## Reciprocal citation plan
 
-- **P4 cites:** Lassner et al. 2022 ×2 (PMC9348842 + PMC9380617), ACGME 2025, HCA Healthcare 2014, Cameron-Miller 2015, MacKinnon-Webb 2018, Roodman et al. 2019, Webb 2014, NRMP, ProPublica, CMS, NIH RePORTER. **Cites Paper 3 (JGME)** at submission once P3 is in print.
+- **P4 cites:** Lassner et al. 2022 ×2 (PMC9348842 + PMC9380617), ACGME 2025, HCA Healthcare 2021, Guldner & Neufeld 2026, Cameron-Miller 2015, MacKinnon-Webb 2018, Roodman et al. 2019, Webb 2014, NRMP, ProPublica, CMS, NIH RePORTER. **Cites Paper 3 (JGME)** at submission once P3 is in print.
 - **P3 cites P4** in §2.1 Data Sources (compresses ~600 words of classification methodology to ~80 words).
 - **P5 (NS spin-off) cites P4** in Methods (cites P4 for the institutional classification methodology used in the NS-specific subset).
 

@@ -425,8 +425,8 @@ These URLs to be inserted into the published paper's Methods section.
 1. Lead with the cohort-conditional construct mismatch finding (L5)
 2. Cite Bestvater & Monroe 2023 as primary theoretical anchor
 3. Cite Burnham 2025 + Codebook LLMs 2025 as recent precedent in target venue
-4. Cite Hopfer et al. 2025 JMIR as closest healthcare-discourse methodological
-   precedent
+4. Cite Gandy, Ivanitskaya, Bacon & Bizri-Baryak 2025 (JMIR Form Res 9:e57395) as the closest
+   healthcare-discourse methodological precedent, and address that it favors VADER over ChatGPT
 5. Position OP vs Reply finding as strongest single exemplar
 6. Include Transparency Statement (Section 9 wording)
 7. Reference OSF deposit DOI for code + data

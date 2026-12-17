@@ -42,7 +42,7 @@ This study analyzes online PSLF discourse on Reddit and Student Doctor Network. 
 
 We score each post on three sentiment instruments: (i) **TextBlob 0.18.0+** lexical polarity, a Naive Bayes scorer using the Pattern.en lexicon (~2,900 hand-coded adjectives), producing a continuous score in [−1, +1]; (ii) **VADER 3.3.2+** compound score (Hutto & Gilbert 2014), a rule-based scorer tuned on social-media text using a 7,500-word lexicon plus rules for negation, intensifiers, punctuation, and capitalization, producing a continuous score in [−1, +1]; and (iii) **Claude Sonnet 4** (claude-sonnet-4-20250514) at temperature=0 via the Anthropic API, prompted to classify each post on a 5-level ordinal sentiment scale (very_negative / negative / neutral / positive / very_positive) along with primary topic and PSLF stance. Continuous polarities are binned into 5 ordinal levels using either fixed thresholds {−0.5, −0.05, +0.05, +0.5} (canonical, VADER convention) or quintile rank (qcut, charitable upper bound that controls for marginal-frequency mismatch). We report results under both binnings.
 
-**Citations:** Hutto & Gilbert (2014); Loria (2018); De Smedt & Daelemans (2012).
+**Citations:** Hutto & Gilbert (2014); Loria (2024); De Smedt & Daelemans (2012).
 
 **Used in:** P1 §3, P2 §3.4 (cite Paper 1 instead of duplicating).
 

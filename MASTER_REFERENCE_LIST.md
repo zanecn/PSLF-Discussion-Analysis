@@ -69,7 +69,8 @@ Citations grouped by topic. Each entry tagged with paper(s) that use it. Use thi
 - **Used in:** P1 §1, §2.1, §3.1; P2 §3.4
 - **Why:** VADER methodology paper.
 
-**Loria, S. (2018).** TextBlob documentation. Release 0.18.0. https://textblob.readthedocs.io/
+**Loria, S. (2024).** TextBlob: Simplified Text Processing (Version 0.18.0) [Computer software]. Released Feb 15, 2024. https://pypi.org/project/textblob/0.18.0/
+- **Dec 2026 fix (audit B5 #39)**: 0.18.0 was released in 2024, not 2018 (PyPI release history). TextBlob has no official citation; cite the software and version. requirements.txt pins only `textblob>=0.17`, so confirm the version actually installed for the scored runs (`pip show textblob` in the run environment) and cite that one.
 - **Used in:** P1 §2.1, §3.1; P2 §3.4
 
 **De Smedt, T. & Daelemans, W. (2012).** Pattern for Python. *Journal of Machine Learning Research*, 13, 2063–2067.
@@ -206,15 +207,17 @@ Citations grouped by topic. Each entry tagged with paper(s) that use it. Use thi
 - **Used in:** P3 background (PSLF servicing failures + 14,000 federal student loan complaints in 2024); also legacy R12 P3 framing context
 - **Verified Round 17++ (2026-05-11)**: Round 17++ audit confirmed via direct CFPB URL.
 
-**Itzkowitz, M. & Akers, B. (2024).** The past, present, and future of the Public Service Loan Forgiveness program. *Brookings*. https://www.brookings.edu/articles/the-past-present-and-future-of-the-public-service-loan-forgiveness-program/
+**Reber, S. & Turner, S. (2026, March 19).** The past, present, and future of the Public Service Loan Forgiveness program. *Brookings Institution*. https://www.brookings.edu/articles/the-past-present-and-future-of-the-public-service-loan-forgiveness-program/
 - **Used in:** P3 background context
+- **Dec 2026 fix (audit B5 #33)**: authors and year were wrong. The page at this URL is by Sarah Reber and Sarah Turner, published Mar 19, 2026. Cite as Reber & Turner (2026) everywhere, including P6 ("Brookings 2024").
 - **Verified Round 17++ (2026-05-11)**: Brookings article confirmed at this exact URL. (Note: lowercase "past, present, and future" with commas in actual title — earlier WebSearch with capitalized-quoted phrasing failed due to that.)
 
 **Student Borrower Protection Center & American Federation of Teachers (2024).** The MOHELA Papers: The Rise of a Student Loan Servicing Giant and the Fall of the Student Loan System. February 2024. https://www.mohelapapers.org/ ; SSRN: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4876434
 - **Used in:** P2 §2.5 (legacy gray-literature MOHELA reference; **note: MOHELA was DROPPED from current Path B P3 — this cite is no longer load-bearing for the substantive arc, but documented here for completeness**)
 - **Verified Round 17++ (2026-05-11)**: Real report. Released February 2024. SSRN abstract 4876434 confirms institutional authorship.
 
-**Tate, S.** Does HCA Qualify for PSLF? *TateEsq.com — Student Loan Lawyer*. https://www.tateesq.com/learn/does-hca-qualify-for-pslf
+**[REMOVED Dec 2026, audit B5 #42 / E2]** Tate, S. Does HCA Qualify for PSLF? TateEsq.com. The URL now serves a general "PSLF Qualifying Employers List" page (updated Dec 14, 2026) with no mention of HCA, residents or GME, so it no longer supports the HCA eligibility claim. P3 §2.3 should rest on the S1/S2/S3 sensitivity analysis and the PSLF regulation (34 CFR 685.219, qualifying employer definition), not on this page. Original entry kept below for the record.
+~~**Tate, S.** Does HCA Qualify for PSLF? *TateEsq.com — Student Loan Lawyer*. https://www.tateesq.com/learn/does-hca-qualify-for-pslf~~
 - **Used in:** P3 §2.3 (HCA-academic eligibility ambiguity context — gray-literature legal commentary)
 - **Why:** Stanley Tate is a real student-loan attorney; substantive claim that HCA is for-profit and HCA-employed residents are not PSLF-eligible regardless of academic affiliation is supported. **Caveat (Round 17++)**: this is a blog/commentary source, NOT peer-reviewed. The current P3 §2.3 HCA-academic ambiguity is addressed via the S1/S2/S3 sensitivity analysis (W-2 employer ambiguity); Tate Esq. can be cited as gray-literature support but should not be the primary basis for the classification.
 
@@ -257,14 +260,14 @@ The following citations were in the prior R12 Notion content but **could NOT be 
 
 **Khoury, M. K., Jones, R. E., Gee, K. M., Taveras, L. R., Boniakowski, A. M., Coleman, D. M., Abdelfattah, K. R., Rectenwald, J. E., & Minter, R. M. (2021).** Trainee Reliance on Public Service Loan Forgiveness. *Journal of Surgical Education*, 78(6). PMC8648921. (Round 17 audit replaces a previous misattribution to "Marcu et al. Federal Reserve Bank of Atlanta Discussion Paper" — that paper does not exist at that title/venue; the underlying PMC8648921 is Khoury et al. in J Surg Educ. The Marcu authors did write "Borrow or Serve? An Economic Analysis of Options for Financing a Medical School Education" PMC5483978, 2017 — see separate entry below if relevant.)
 - **Used in:** P3 §1.1
-- **Why:** Survey of US surgical trainees (n=934, 44.5% using PSLF; 20% report PSLF impacts career decisions). Direct precedent for P3's behavioral-mechanism framing.
+- **Why:** Survey of physician trainees in all specialties at three institutions (UT Southwestern, UW-Madison, Michigan; n=934, 37.6% response rate). 416/934 (44.5%) were in or planned to enter PSLF; among those 416, 82 (19.7%) said PSLF affected their career decisions. Surgical trainees (175/934) were more likely to participate (53.1% vs 42.6%). Direct precedent for P3's behavioral-mechanism framing.
+- **Dec 2026 fix (audit B5 #38)**: this was described as a survey of surgical trainees; it is an all-specialty survey published in a surgical journal. The 20% figure is a share of PSLF participants, not of all respondents. Full citation: *J Surg Educ* 78(6):1878–1884. doi:10.1016/j.jsurg.2021.06.015. PMID 34266790.
 
 **Marcu, M. I., Kellermann, A. L., Hunter, C., Curtis, J., Rice, C., & Wilensky, G. R. (2017).** Borrow or Serve? An Economic Analysis of Options for Financing a Medical School Education. *Academic Medicine*, 92(7), 966–975. PMC5483978. https://pmc.ncbi.nlm.nih.gov/articles/PMC5483978/
 - **Used in:** P3 §1.1 (financing-decision economic analysis — distinct from PSLF-reliance survey above)
 - **Why:** Round 17++ audit fixed author list (Crecelius & Lieberman are NOT authors; actual co-authors are Rice & Wilensky). Added volume/issue/page numbers (92(7):966-975) and DOI confirmation.
 
-**Student Borrower Protection Center & American Federation of Teachers (2024).** PSLF Servicer Performance Report.
-- **Used in:** P2 §2.5; P3 (background only; not central)
+**[REMOVED Dec 2026, audit B5 #41]** "Student Borrower Protection Center & American Federation of Teachers (2024). PSLF Servicer Performance Report." No report by this title exists on protectborrowers.org or aft.org. The verified joint SBPC/AFT report is *The MOHELA Papers* (Feb 2024; SSRN 4876434; entry above). If a servicing-failure cite is needed, use that or the real AFT/SBPC "Broken Promises" reports (Aug 12 and Oct 13, 2020), after opening them.
 
 **Pew Research Center (2024).** Public attitudes on student loan forgiveness.
 - **Used in:** P2 §2.5
@@ -292,8 +295,14 @@ The following citations were in the prior R12 Notion content but **could NOT be 
 
 ## For-profit chain residency expansion
 
-**HCA Healthcare (2014).** Graduate Medical Education Expansion Announcement.
-- **Used in:** P3 §1.2
+**[REPLACED Dec 2026, audit B5 #41 / E2]** "HCA Healthcare (2014). Graduate Medical Education Expansion Announcement." No 2014 HCA announcement exists. HCA's GME plan was reported in Dec 2012 (training to start in 2014), and HCA's own later releases date the growth "since 2014". Use:
+
+**HCA Healthcare. (2021, March 22).** [Press release on GME growth: "adding more than 3,500 new residency positions since 2014"; 304 ACGME-accredited programs, 5,100+ residents, 61 hospitals, 16 states]. *Business Wire*. https://www.businesswire.com/news/home/20210322005118/en/ (open and copy the exact release title before citing)
+- **Used in:** P3 §1.2; P4 and P5 background blocks
+
+**Guldner, G., & Neufeld, A. (2026).** A scalable model for resident and faculty well-being: Applying self-determination theory and the job demands-resources framework in graduate medical education. *HCA Healthcare Journal of Medicine*, 7(2), 223–228. doi:10.36518/2689-0216.2436. PMID 42158488.
+- **Used in:** P3 §1.2 (scale of HCA's GME system: "more than 5800 residents across 366 programs at 85 hospitals", abstract)
+- **Caveat:** this is a well-being paper; cite it only for the system's size, and say the figure is HCA's own.
 
 **[REPLACED — Round 17++ audit, 2026-05-11]** A prior entry "Salsberg, E. (2017). The For-Profit Path to Graduate Medical Education. *Health Affairs Forefront*" CANNOT be verified at this title/year via WebSearch. Real Salsberg work in Health Affairs exists but is dated 2014 (the IOM report commentary "The 2014 GME Residency Match Results: Is There Really A 'GME Squeeze'?"), and I could not confirm a Salsberg 2017 piece on for-profit GME. The substantive claim (HCA / for-profit GME expansion since 2014) is verifiable elsewhere — substitute with these confirmed peer-reviewed sources:
 
@@ -310,7 +319,8 @@ The following citations were in the prior R12 Notion content but **could NOT be 
 **[REMOVED 2026-05-16] Whitcomb, M. E. (2014). Acad Med 89(10)** — flagged unverifiable in R17++; two follow-up WebSearches (2026-05-16) for "Whitcomb 2014 89(10) Common Set of Standards GME" returned no matching record. Whitcomb is a real Acad Med author (editor-in-chief through 2007; pieces in 2009 and 2013), but no 89(10) 2014 paper with this title surfaces in PubMed or Acad Med archives. Entry removed per R17++ zero-tolerance rule + the "substitute or remove" instruction. **Not inline-cited in any active paper**, so no substitution needed; P3 §1.2 already uses Lassner et al. 2022 (×2) + ACGME 2025 + HCA Healthcare 2014 to cover the for-profit GME-expansion territory.
 
 **ACGME (2025).** ACGME Accreditation Data Annual Report. https://www.acgme.org/about/publications-and-resources/annual-data-reports/
-- **Used in:** P3 §1.2, §2.1
+- **Used in:** P3 §2.1
+- **Dec 2026 fix (audit B5 #35)**: removed from P3 §1.2. The report does not give a count of for-profit-chain programs, and the draft's "over 100 ACGME-accredited programs" understated HCA alone (366 programs; Guldner & Neufeld 2026).
 
 **AAMC (2024).** Medical Student Education: Debt, Costs, and Loan Repayment Fact Card. https://www.aamc.org/data-reports/students-residents/data/aamc-debt-fact-cards
 - **Used in:** P3 §1.1
@@ -326,18 +336,24 @@ The following citations were in the prior R12 Notion content but **could NOT be 
 
 ## Workforce / HPSA / NHSC
 
-**Pathman, D. E. & Konrad, T. R. (2004).** Retention of primary care physicians in rural health professional shortage areas. *American Journal of Public Health*. PMID 15451741. https://pubmed.ncbi.nlm.nih.gov/15451741/
+**Pathman, D. E., Konrad, T. R., Dann, R., & Koch, G. (2004).** Retention of primary care physicians in rural health professional shortage areas. *American Journal of Public Health*, 94(10), 1723–1729. doi:10.2105/ajph.94.10.1723. PMID 15451741. https://pubmed.ncbi.nlm.nih.gov/15451741/
+- **Dec 2026 fix**: four authors, not two; added volume, issue, pages and DOI (PubMed record).
 - **Used in:** P3 §1.2 (background — rural HPSA primary-care retention is similar to non-HPSAs; "principal dynamic is too few physicians recruited")
 
-**Pathman, D. E., Konrad, T. R., et al. (2006).** National Health Service Corps Staffing and the Growth of the Local Rural Non-NHSC Primary Care Physician Workforce. *Journal of Rural Health*. doi:10.1111/j.1748-0361.2006.00048.x
+**Pathman, D. E., Fryer, G. E., Phillips, R. L., Smucny, J., Miyoshi, T., & Green, L. A. (2006).** National Health Service Corps staffing and the growth of the local rural non-NHSC primary care physician workforce. *Journal of Rural Health*, 22(4), 285–293. doi:10.1111/j.1748-0361.2006.00048.x. PMID 17010024.
+- **Dec 2026 fix (audit B5 #34)**: Konrad is not an author of this paper (PubMed record lists six authors, above).
 - **Used in:** P3 §1.2 (NHSC growth context for primary-care workforce)
 - **Why (Round 17++ added 2026-05-11)**: Replaces prior placeholder "Pathman & Konrad (multiple years) — specific citations TBD." Two specific peer-reviewed papers identified via WebSearch. Authors verified as real (Cecil G. Sheps Center for Health Services Research at UNC Chapel Hill).
 
-**Collier, D., Fitzpatrick, D., Fann, C., Engram, F., Bruzzano, C., & Keyes, M. (2024).** The Public Service Loan Forgiveness Program and the Purpose of Higher Education. *Critical Education*. https://ices.library.ubc.ca/index.php/criticaled/article/view/187226
+**McKinnon-Crowley, S., & Harris, S. (2026).** The Public Service Loan Forgiveness Program and the purpose of higher education. *Critical Education*, 17(1), 104–122. doi:10.14288/ce.v17i1.187226. https://ices.library.ubc.ca/index.php/criticaled/article/view/187226
+
+**Collier, D., Fitzpatrick, D., Fann, C., Engram, F., Bruzzano, C., & Keyes, T. (2026).** Pause and effect: Examining the dynamics of the student loan pause and the challenge of resuming payments for Public Service Loan Forgiveness borrowers. *Higher Education Politics & Economics*, 12(2), 28–55. doi:10.32674/ykznrz79. https://ojed.org/hepe/article/view/11264
+- **Dec 2026 fix (audit B5 #36 / E2)**: the old entry joined the Critical Education title to the Collier et al. author list and the wrong year. They are two papers: the Critical Education article is McKinnon-Crowley & Harris (Baylor; published Feb 17, 2026), and Collier et al. is the HEPE paper (earlier SSRN versions 4812825, 5209843). HEPE prints the last author as Tomecca Keyes; SSRN as Mecca Keyes. "Dub Thee, The Forgiven" (Collier et al. 2024) remains an SSRN working paper (4812638) with no journal version found.
 - **Used in:** P2 §2.5 (qualitative PSLF interview-based literature)
 - **Why (Round 17++ verified 2026-05-11)**: Real paper at *Critical Education* (UBC library). Companion SSRN-only papers by same authors: "Pause and Effect" (abstract_id 4812825; n=104 borrowers, semi-structured interviews July-Sept 2023) and "Dub Thee, The Forgiven" (abstract_id 4812638; n=35 forgiven borrowers).
 
-**[ASU EPAA Author(s)] (2024).** Experiences of Higher Education Staff Navigating Public Service Loan Forgiveness. *Education Policy Analysis Archives*. https://epaa.asu.edu/index.php/epaa/article/download/9346/3641/45718
+**Taylor, Z. W., Rainey, E. A., Carter, D., Maldonado, A., George, D., Ziegler, P., & Wandel, K. W. (2026).** "Nightmares" and "horror stories": Experiences of higher education staff navigating public service loan forgiveness. *Education Policy Analysis Archives*, 34(26). doi:10.14507/epaa.34.9346. https://epaa.asu.edu/index.php/epaa/article/view/9346
+- **Dec 2026 fix (audit B5 #37 / E2)**: authors, year and volume were missing or wrong (published Mar 10, 2026, vol 34 no 26, not 2024 vol 32 no 137). The article page lists seven authors; the PDF's suggested citation omits Carter. This entry follows the article page.
 - **Used in:** P2 §2.5 (qualitative PSLF literature; higher-ed staff experience)
 - **Why (Round 17++ verified 2026-05-11)**: Paper exists at EPAA (ASU); URL confirmed. Pin author list from journal page before final draft.
 
